@@ -1191,8 +1191,10 @@ body.home #primary > #content > article > .entry-main > .entry-header {
 }
 
 
-.ccp-shortcut {
+.ccp-shortcut,
+.ccp-shortcut:visited {
     display: flex;
+    align-items: center;
     flex-direction: column;
     justify-content: space-between;
 
@@ -1207,22 +1209,24 @@ body.home #primary > #content > article > .entry-main > .entry-header {
     background: var(--ccp-white);
     box-shadow: var(--ccp-shadow-sm);
 
-    color: var(--ccp-green-900);
+    color: var(--ccp-red-700);
+    text-align: center;
     text-decoration: none;
 
     transition:
         border-color var(--ccp-transition),
         box-shadow var(--ccp-transition),
+        color var(--ccp-transition),
         transform var(--ccp-transition);
 }
 
 
 .ccp-shortcut:hover {
-    border-color: rgb(0 75 53 / 0.25);
+    border-color: var(--ccp-red-700);
 
     box-shadow: var(--ccp-shadow-md);
 
-    color: var(--ccp-green-900);
+    color: var(--ccp-red-800);
 
     text-decoration: none;
 
@@ -1238,7 +1242,7 @@ body.home #primary > #content > article > .entry-main > .entry-header {
     width: 52px;
     height: 52px;
 
-    margin-bottom: var(--ccp-space-4);
+    margin: 0 auto var(--ccp-space-4);
 
     color: var(--ccp-green-800);
 }
@@ -1266,9 +1270,11 @@ body.home #primary > #content > article > .entry-main > .entry-header {
 }
 
 
-.ccp-shortcut__title {
+.ccp-shortcut__title,
+.ccp-shortcut__title:visited {
     display: block;
 
+    color: inherit;
     font-weight: 650;
     line-height: 1.35;
 }
@@ -1279,7 +1285,7 @@ body.home #primary > #content > article > .entry-main > .entry-header {
 
     margin-top: var(--ccp-space-4);
 
-    color: var(--ccp-green-700);
+    color: inherit;
     font-size: 1.25rem;
 }
 
@@ -1634,7 +1640,8 @@ body.home #primary > #content > article > .entry-main > .entry-header {
 }
 
 
-.ccp-region-card {
+.ccp-region-card,
+.ccp-region-card:visited {
     display: flex;
     align-items: center;
 
@@ -1651,22 +1658,23 @@ body.home #primary > #content > article > .entry-main > .entry-header {
     background: var(--ccp-white);
     box-shadow: var(--ccp-shadow-sm);
 
-    color: var(--ccp-green-900);
+    color: var(--ccp-red-700);
     text-decoration: none;
 
     transition:
         border-color var(--ccp-transition),
         box-shadow var(--ccp-transition),
+        color var(--ccp-transition),
         transform var(--ccp-transition);
 }
 
 
 .ccp-region-card:hover {
-    border-color: rgb(0 75 53 / 0.25);
+    border-color: var(--ccp-red-700);
 
     box-shadow: var(--ccp-shadow-md);
 
-    color: var(--ccp-green-900);
+    color: var(--ccp-red-800);
 
     text-decoration: none;
 
@@ -1679,10 +1687,14 @@ body.home #primary > #content > article > .entry-main > .entry-header {
 
     width: 3rem;
     height: 3rem;
+
+    color: var(--ccp-green-800);
 }
 
 
-.ccp-region-card__title {
+.ccp-region-card__title,
+.ccp-region-card__title:visited {
+    color: inherit;
     font-weight: 650;
     line-height: 1.3;
 }
