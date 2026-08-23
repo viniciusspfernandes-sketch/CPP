@@ -30,6 +30,27 @@
 
 
     /* ------------------------------------------------------
+       Papéis semânticos
+       ------------------------------------------------------ */
+
+    --ccp-primary-dark: var(--ccp-red-800);
+    --ccp-primary: var(--ccp-red-700);
+    --ccp-primary-light: var(--ccp-red-600);
+
+    --ccp-secondary-dark: var(--ccp-green-900);
+    --ccp-secondary: var(--ccp-green-800);
+    --ccp-secondary-light: var(--ccp-green-700);
+
+    --ccp-gradient-primary:
+        linear-gradient(
+            135deg,
+            var(--ccp-red-800) 0%,
+            var(--ccp-red-700) 55%,
+            var(--ccp-red-600) 100%
+        );
+
+
+    /* ------------------------------------------------------
        Neutros
        ------------------------------------------------------ */
 
@@ -96,10 +117,10 @@
        ------------------------------------------------------ */
 
     --ccp-shadow-sm:
-        0 2px 8px rgb(0 51 38 / 0.06);
+        0 2px 8px rgb(0 0 0 / 0.07);
 
     --ccp-shadow-md:
-        0 8px 24px rgb(0 51 38 / 0.08);
+        0 8px 24px rgb(0 0 0 / 0.1);
 
 
     /* ------------------------------------------------------
@@ -291,7 +312,7 @@ body.home #primary > #content > article > .entry-main > .entry-header {
     border: 1px solid var(--ccp-border);
     border-radius: var(--ccp-radius-md);
     background: var(--ccp-cream);
-    color: var(--ccp-green-900);
+    color: var(--ccp-primary-dark);
     font-family: var(--ccp-font-body);
     font-size: 0.9375rem;
     font-weight: 600;
@@ -306,14 +327,14 @@ body.home #primary > #content > article > .entry-main > .entry-header {
 
 
 .ccp-header-utility__link:hover {
-    border-color: var(--ccp-green-800);
+    border-color: var(--ccp-primary);
     background: var(--ccp-white);
-    color: var(--ccp-green-800);
+    color: var(--ccp-primary);
 }
 
 
 .ccp-header-utility__link:focus-visible {
-    outline: 3px solid var(--ccp-gold-600);
+    outline: 3px solid var(--ccp-gold-700);
     outline-offset: 3px;
 }
 
@@ -335,9 +356,9 @@ body.home #primary > #content > article > .entry-main > .entry-header {
     position: relative;
     width: 100%;
     margin: 0;
-    border-top: 3px solid var(--ccp-red-700);
-    border-bottom: 3px solid var(--ccp-red-700);
-    background: var(--ccp-green-900);
+    border-top: 4px solid transparent;
+    border-bottom: 2px solid var(--ccp-secondary-light);
+    background: var(--ccp-gradient-primary);
     box-shadow: none;
 }
 
@@ -378,7 +399,7 @@ body.home #primary > #content > article > .entry-main > .entry-header {
 .main-navigation ul li:focus-within > a,
 .main-navigation ul li a:hover,
 .main-navigation ul li a:focus {
-    background: var(--ccp-green-800);
+    background: var(--ccp-primary-light);
     color: var(--ccp-white);
 }
 
@@ -387,7 +408,8 @@ body.home #primary > #content > article > .entry-main > .entry-header {
 .main-navigation ul li.current-menu-ancestor > a,
 .main-navigation ul li.current_page_item > a,
 .main-navigation ul li.current_page_ancestor > a {
-    background: var(--ccp-green-950);
+    background: var(--ccp-primary-dark);
+    box-shadow: inset 0 -3px 0 var(--ccp-cream);
     color: var(--ccp-white);
 }
 
@@ -415,19 +437,20 @@ body.home #primary > #content > article > .entry-main > .entry-header {
 .main-navigation ul ul li a:hover,
 .main-navigation ul ul li a:focus {
     background: var(--ccp-cream);
-    color: var(--ccp-green-900);
+    color: var(--ccp-primary-dark);
 }
 
 
 .main-navigation ul ul li.current-menu-item > a,
 .main-navigation ul ul li.current-menu-ancestor > a {
-    background: var(--ccp-green-900);
+    background: var(--ccp-primary-dark);
+    box-shadow: none;
     color: var(--ccp-white);
 }
 
 
 .main-navigation .search-icon {
-    background: var(--ccp-green-950);
+    background: var(--ccp-primary-dark);
 }
 
 
@@ -439,7 +462,7 @@ body.home #primary > #content > article > .entry-main > .entry-header {
 
 .main-navigation .search-icon:hover,
 .main-navigation .search-icon:focus-within {
-    background: var(--ccp-green-800);
+    background: var(--ccp-primary-light);
 }
 
 
@@ -456,8 +479,13 @@ body.home #primary > #content > article > .entry-main > .entry-header {
 
 
 .main-navigation a:focus-visible {
-    outline: 3px solid var(--ccp-gold-600);
+    outline: 3px solid var(--ccp-cream);
     outline-offset: -3px;
+}
+
+
+.main-navigation ul ul a:focus-visible {
+    outline-color: var(--ccp-gold-700);
 }
 
 
@@ -502,7 +530,7 @@ body.home #primary > #content > article > .entry-main > .entry-header {
 .ccp-home-contact h2 {
     margin-top: 0;
 
-    color: var(--ccp-green-900);
+    color: var(--ccp-primary-dark);
 
     font-family: var(--ccp-font-heading);
     font-size: clamp(1.6rem, 3vw, 2.25rem);
@@ -535,14 +563,14 @@ body.home #primary > #content > article > .entry-main > .entry-header {
     align-items: center;
     gap: 0.4rem;
 
-    color: var(--ccp-red-700);
+    color: var(--ccp-primary);
     font-weight: 600;
     text-decoration: none;
 }
 
 
 .ccp-section-link:hover {
-    color: var(--ccp-red-800);
+    color: var(--ccp-primary-dark);
     text-decoration: underline;
     text-underline-offset: 0.2em;
 }
@@ -556,7 +584,7 @@ body.home #primary > #content > article > .entry-main > .entry-header {
 .ccp-section-intro h2 {
     margin: 0;
 
-    color: var(--ccp-green-900);
+    color: var(--ccp-primary-dark);
 
     font-family: var(--ccp-font-heading);
     font-size: clamp(1.6rem, 3vw, 2.25rem);
@@ -627,7 +655,7 @@ body.home #primary > #content > article > .entry-main > .entry-header {
 
 
 .ccp-feature-card:hover {
-    border-color: rgb(0 75 53 / 0.3);
+    border-color: rgb(181 31 46 / 0.3);
 
     box-shadow: var(--ccp-shadow-md);
 
@@ -639,7 +667,7 @@ body.home #primary > #content > article > .entry-main > .entry-header {
 
 
 .ccp-feature-card:focus-visible {
-    outline: 3px solid var(--ccp-gold-600);
+    outline: 3px solid var(--ccp-gold-700);
     outline-offset: 3px;
 }
 
@@ -657,7 +685,7 @@ body.home #primary > #content > article > .entry-main > .entry-header {
     border-radius: var(--ccp-radius-md);
 
     background: var(--ccp-cream);
-    color: var(--ccp-green-800);
+    color: var(--ccp-secondary);
 }
 
 
@@ -676,7 +704,7 @@ body.home #primary > #content > article > .entry-main > .entry-header {
 .ccp-feature-card__title {
     margin: 0 0 var(--ccp-space-3);
 
-    color: var(--ccp-green-900);
+    color: var(--ccp-primary-dark);
 
     font-family: var(--ccp-font-heading);
     font-size: clamp(1.15rem, 1.6vw, 1.4rem);
@@ -708,14 +736,14 @@ body.home #primary > #content > article > .entry-main > .entry-header {
     margin-top: auto;
     padding-top: var(--ccp-space-5);
 
-    color: var(--ccp-red-700);
+    color: var(--ccp-primary);
     font-weight: 650;
     text-decoration: none;
 }
 
 
 .ccp-feature-card:hover .ccp-feature-card__action {
-    color: var(--ccp-red-800);
+    color: var(--ccp-primary-dark);
     text-decoration: underline;
     text-underline-offset: 0.2em;
 }
@@ -849,7 +877,7 @@ body.home #primary > #content > article > .entry-main > .entry-header {
 .ccp-institutional-fact dt {
     margin: 0 0 var(--ccp-space-2);
 
-    color: var(--ccp-green-800);
+    color: var(--ccp-secondary);
 
     font-size: 0.875rem;
     font-weight: 700;
@@ -986,7 +1014,7 @@ body.home #primary > #content > article > .entry-main > .entry-header {
 .ccp-memory-fact dt {
     margin: 0 0 var(--ccp-space-2);
 
-    color: var(--ccp-green-900);
+    color: var(--ccp-primary-dark);
 
     font-family: var(--ccp-font-heading);
     font-size: 1.5rem;
@@ -1014,7 +1042,7 @@ body.home #primary > #content > article > .entry-main > .entry-header {
 .ccp-home-hero {
     overflow: hidden;
 
-    background: var(--ccp-green-900);
+    background: var(--ccp-gradient-primary);
     color: var(--ccp-white);
 }
 
@@ -1037,7 +1065,7 @@ body.home #primary > #content > article > .entry-main > .entry-header {
 
     padding: clamp(2rem, 5vw, 4.5rem);
 
-    background: var(--ccp-green-900);
+    background: transparent;
     color: var(--ccp-white);
 }
 
@@ -1087,7 +1115,7 @@ body.home #primary > #content > article > .entry-main > .entry-header {
         var(--ccp-space-6)
     );
 
-    background: var(--ccp-green-900);
+    background: transparent;
 }
 
 
@@ -1132,13 +1160,13 @@ body.home #primary > #content > article > .entry-main > .entry-header {
 
 .ccp-button--primary {
     background: var(--ccp-white);
-    color: var(--ccp-green-900);
+    color: var(--ccp-primary);
 }
 
 
 .ccp-button--primary:hover {
     background: var(--ccp-cream);
-    color: var(--ccp-green-950);
+    color: var(--ccp-primary-dark);
 }
 
 
@@ -1209,7 +1237,7 @@ body.home #primary > #content > article > .entry-main > .entry-header {
     background: var(--ccp-white);
     box-shadow: var(--ccp-shadow-sm);
 
-    color: var(--ccp-red-700);
+    color: var(--ccp-primary);
     text-align: center;
     text-decoration: none;
 
@@ -1222,11 +1250,11 @@ body.home #primary > #content > article > .entry-main > .entry-header {
 
 
 .ccp-shortcut:hover {
-    border-color: var(--ccp-red-700);
+    border-color: var(--ccp-primary);
 
     box-shadow: var(--ccp-shadow-md);
 
-    color: var(--ccp-red-800);
+    color: var(--ccp-primary-dark);
 
     text-decoration: none;
 
@@ -1244,7 +1272,7 @@ body.home #primary > #content > article > .entry-main > .entry-header {
 
     margin: 0 auto var(--ccp-space-4);
 
-    color: var(--ccp-green-800);
+    color: var(--ccp-secondary);
 }
 
 
@@ -1322,7 +1350,7 @@ body.home #primary > #content > article > .entry-main > .entry-header {
 
     margin-bottom: var(--ccp-space-2);
 
-    color: var(--ccp-red-700);
+    color: var(--ccp-primary);
 
     font-size: 0.8rem;
     font-weight: 700;
@@ -1352,7 +1380,7 @@ body.home #primary > #content > article > .entry-main > .entry-header {
 
     min-height: 44px;
 
-    color: var(--ccp-red-700);
+    color: var(--ccp-primary);
 
     font-weight: 600;
     text-decoration: none;
@@ -1360,7 +1388,7 @@ body.home #primary > #content > article > .entry-main > .entry-header {
 
 
 .ccp-home-news-header .ccp-section-heading__link:hover {
-    color: var(--ccp-red-800);
+    color: var(--ccp-primary-dark);
 
     text-decoration: underline;
     text-underline-offset: 0.2em;
@@ -1412,7 +1440,7 @@ body.home #primary > #content > article > .entry-main > .entry-header {
     overflow: hidden;
 
     border: 1px solid var(--ccp-border);
-    border-top: 4px solid var(--ccp-green-800);
+    border-top: 4px solid var(--ccp-primary);
     border-radius: var(--ccp-radius-md);
 
     background: var(--ccp-white);
@@ -1426,8 +1454,8 @@ body.home #primary > #content > article > .entry-main > .entry-header {
 
 
 .ccp-home-news-loop article:hover {
-    border-color: rgb(0 75 53 / 0.3);
-    border-top-color: var(--ccp-green-800);
+    border-color: rgb(181 31 46 / 0.3);
+    border-top-color: var(--ccp-primary-dark);
 
     box-shadow: var(--ccp-shadow-md);
 
@@ -1462,7 +1490,7 @@ body.home #primary > #content > article > .entry-main > .entry-header {
     margin: 0;
     padding: 0;
 
-    color: var(--ccp-green-900);
+    color: var(--ccp-primary-dark);
 
     font-family: var(--ccp-font-heading);
     font-size: clamp(1.25rem, 2vw, 1.55rem);
@@ -1477,7 +1505,7 @@ body.home #primary > #content > article > .entry-main > .entry-header {
 
 
 .ccp-home-news-loop .entry-title a:hover {
-    color: var(--ccp-red-700);
+    color: var(--ccp-primary);
     text-decoration: underline;
     text-decoration-thickness: 0.08em;
     text-underline-offset: 0.16em;
@@ -1501,7 +1529,7 @@ body.home #primary > #content > article > .entry-main > .entry-header {
 
 
 .ccp-home-news-loop .entry-meta a:hover {
-    color: var(--ccp-red-700);
+    color: var(--ccp-primary);
 }
 
 
@@ -1547,7 +1575,7 @@ body.home #primary > #content > article > .entry-main > .entry-header {
     background: transparent;
     box-shadow: none;
 
-    color: var(--ccp-red-700);
+    color: var(--ccp-primary);
 
     font-weight: 600;
     text-decoration: none;
@@ -1555,7 +1583,7 @@ body.home #primary > #content > article > .entry-main > .entry-header {
 
 
 .ccp-home-news-loop .more-link:hover {
-    color: var(--ccp-red-800);
+    color: var(--ccp-primary-dark);
     text-decoration: underline;
     text-underline-offset: 0.2em;
 }
@@ -1589,7 +1617,7 @@ body.home #primary > #content > article > .entry-main > .entry-header {
 
 
 .ccp-home-news-loop a:focus-visible {
-    outline: 3px solid var(--ccp-gold-600);
+    outline: 3px solid var(--ccp-gold-700);
     outline-offset: 3px;
 }
 
@@ -1658,7 +1686,7 @@ body.home #primary > #content > article > .entry-main > .entry-header {
     background: var(--ccp-white);
     box-shadow: var(--ccp-shadow-sm);
 
-    color: var(--ccp-red-700);
+    color: var(--ccp-primary);
     text-decoration: none;
 
     transition:
@@ -1670,11 +1698,11 @@ body.home #primary > #content > article > .entry-main > .entry-header {
 
 
 .ccp-region-card:hover {
-    border-color: var(--ccp-red-700);
+    border-color: var(--ccp-primary);
 
     box-shadow: var(--ccp-shadow-md);
 
-    color: var(--ccp-red-800);
+    color: var(--ccp-primary-dark);
 
     text-decoration: none;
 
@@ -1688,7 +1716,7 @@ body.home #primary > #content > article > .entry-main > .entry-header {
     width: 3rem;
     height: 3rem;
 
-    color: var(--ccp-green-800);
+    color: var(--ccp-secondary);
 }
 
 
@@ -1746,7 +1774,7 @@ body.home #primary > #content > article > .entry-main > .entry-header {
 .ccp-document-group__header h3 {
     margin: 0;
 
-    color: var(--ccp-green-900);
+    color: var(--ccp-primary-dark);
 
     font-family: var(--ccp-font-heading);
     font-size: 1.35rem;
@@ -1759,6 +1787,8 @@ body.home #primary > #content > article > .entry-main > .entry-header {
 
     width: 2rem;
     height: 2rem;
+
+    color: var(--ccp-secondary);
 }
 
 
@@ -1797,7 +1827,7 @@ body.home #primary > #content > article > .entry-main > .entry-header {
 
 
 .ccp-document-list a:hover {
-    color: var(--ccp-green-800);
+    color: var(--ccp-primary);
 
     text-decoration: underline;
     text-underline-offset: 0.18em;
@@ -1812,7 +1842,7 @@ body.home #primary > #content > article > .entry-main > .entry-header {
 
 
 .ccp-document-group__more {
-    color: var(--ccp-green-800);
+    color: var(--ccp-primary);
     font-weight: 600;
     text-decoration: none;
 }
@@ -1872,6 +1902,8 @@ body.home #primary > #content > article > .entry-main > .entry-header {
 
     width: 3rem;
     height: 3rem;
+
+    color: var(--ccp-secondary);
 }
 
 
@@ -1894,7 +1926,7 @@ body.home #primary > #content > article > .entry-main > .entry-header {
 
     margin-block: 0.1rem;
 
-    color: var(--ccp-green-900);
+    color: var(--ccp-primary-dark);
 
     font-family: var(--ccp-font-heading);
     font-size: clamp(1.8rem, 3vw, 2.6rem);
@@ -1955,7 +1987,7 @@ body.home #primary > #content > article > .entry-main > .entry-header {
 
     margin-bottom: var(--ccp-space-4);
 
-    border: 3px solid var(--ccp-green-700);
+    border: 3px solid var(--ccp-secondary-light);
     border-radius: 50%;
 
     background: var(--ccp-white);
@@ -1967,7 +1999,7 @@ body.home #primary > #content > article > .entry-main > .entry-header {
 
     margin-bottom: var(--ccp-space-2);
 
-    color: var(--ccp-green-900);
+    color: var(--ccp-primary-dark);
 
     font-family: var(--ccp-font-heading);
     font-size: 1.45rem;
@@ -1989,13 +2021,7 @@ body.home #primary > #content > article > .entry-main > .entry-header {
 .ccp-home-contact {
     padding-block: var(--ccp-space-6);
 
-    background:
-        linear-gradient(
-            90deg,
-            var(--ccp-green-900) 0%,
-            var(--ccp-green-900) 52%,
-            var(--ccp-red-700) 100%
-        );
+    background: var(--ccp-gradient-primary);
 
     color: var(--ccp-white);
 }
@@ -2036,13 +2062,13 @@ body.home #primary > #content > article > .entry-main > .entry-header {
 
 .ccp-button--contact {
     background: var(--ccp-white);
-    color: var(--ccp-green-900);
+    color: var(--ccp-primary-dark);
 }
 
 
 .ccp-button--contact:hover {
     background: var(--ccp-cream);
-    color: var(--ccp-green-950);
+    color: var(--ccp-primary-dark);
 }
 
 
@@ -2050,6 +2076,30 @@ body.home #primary > #content > article > .entry-main > .entry-header {
 /* ==========================================================
    14. RODAPÉ — LINKS ÚTEIS
    ========================================================== */
+
+#colophon.site-footer,
+#colophon.site-footer #site-info {
+    background: var(--ccp-primary-dark);
+    color: var(--ccp-white);
+}
+
+
+#colophon.site-footer #site-info a,
+#colophon.site-footer #site-info a:visited {
+    color: var(--ccp-white);
+}
+
+
+#colophon.site-footer #site-info a:hover {
+    color: var(--ccp-cream);
+}
+
+
+#colophon.site-footer a:focus-visible {
+    outline: 3px solid var(--ccp-cream);
+    outline-offset: 3px;
+}
+
 
 .ccp-footer-links {
     width: 100%;
@@ -2133,7 +2183,7 @@ body.home #primary > #content > article > .entry-main > .entry-header {
 
 
 .ccp-footer-links__list a:focus-visible {
-    outline: 3px solid var(--ccp-gold-600);
+    outline: 3px solid var(--ccp-cream);
     outline-offset: 3px;
 }
 
@@ -2178,7 +2228,7 @@ body.home #primary > #content > article > .entry-main > .entry-header {
 
     caption-side: top;
 
-    color: var(--ccp-green-900);
+    color: var(--ccp-primary-dark);
 
     font-size: 1.1rem;
     font-weight: 650;
@@ -2203,7 +2253,7 @@ body.home #primary > #content > article > .entry-main > .entry-header {
 #primary .entry-content table thead th {
     border-color: rgb(255 255 255 / 0.22);
 
-    background: var(--ccp-green-900);
+    background: var(--ccp-primary-dark);
     color: var(--ccp-white);
 
     font-weight: 700;
@@ -2212,7 +2262,7 @@ body.home #primary > #content > article > .entry-main > .entry-header {
 
 #primary .entry-content table tbody th {
     background: var(--ccp-cream);
-    color: var(--ccp-green-900);
+    color: var(--ccp-primary-dark);
 
     font-weight: 700;
 }
@@ -2232,7 +2282,7 @@ body.home #primary > #content > article > .entry-main > .entry-header {
 
 
 #primary .entry-content table a {
-    color: var(--ccp-green-800);
+    color: var(--ccp-primary);
 
     text-decoration: underline;
     text-decoration-thickness: 0.08em;
@@ -2246,7 +2296,7 @@ body.home #primary > #content > article > .entry-main > .entry-header {
 
 
 #primary .entry-content table a:hover {
-    color: var(--ccp-red-800);
+    color: var(--ccp-primary-dark);
 }
 
 
@@ -2256,8 +2306,13 @@ body.home #primary > #content > article > .entry-main > .entry-header {
 
 
 #primary .entry-content table a:focus-visible {
-    outline: 3px solid var(--ccp-gold-600);
+    outline: 3px solid var(--ccp-gold-700);
     outline-offset: 2px;
+}
+
+
+#primary .entry-content table thead a:focus-visible {
+    outline-color: var(--ccp-cream);
 }
 
 
@@ -2266,18 +2321,24 @@ body.home #primary > #content > article > .entry-main > .entry-header {
    15. LINKS E FOCO — ACESSIBILIDADE
    ========================================================== */
 
-.ccp-home-hero a:focus-visible,
 .ccp-home-shortcuts a:focus-visible,
 .ccp-home-news-header a:focus-visible,
 .ccp-home-regions a:focus-visible,
 .ccp-home-activity a:focus-visible,
 .ccp-home-stats a:focus-visible,
 .ccp-home-history a:focus-visible,
+.ccp-home-shortcuts button:focus-visible,
+.ccp-home-stats button:focus-visible {
+    outline: 3px solid var(--ccp-gold-700);
+    outline-offset: 3px;
+}
+
+
+.ccp-home-hero a:focus-visible,
 .ccp-home-contact a:focus-visible,
 .ccp-home-hero button:focus-visible,
-.ccp-home-shortcuts button:focus-visible,
 .ccp-home-contact button:focus-visible {
-    outline: 3px solid var(--ccp-gold-600);
+    outline: 3px solid var(--ccp-cream);
     outline-offset: 3px;
 }
 
