@@ -20,6 +20,7 @@
     --ccp-green-800: #075c43;
     --ccp-green-700: #0b6a4c;
 
+    --ccp-red-900: #7d1420;
     --ccp-red-800: #9f1c29;
     --ccp-red-700: #b51f2e;
     --ccp-red-600: #c92b38;
@@ -44,8 +45,8 @@
     --ccp-gradient-primary:
         linear-gradient(
             135deg,
-            var(--ccp-red-800) 0%,
-            var(--ccp-red-700) 55%,
+            var(--ccp-red-900) 0%,
+            var(--ccp-red-700) 52%,
             var(--ccp-red-600) 100%
         );
 
@@ -327,7 +328,7 @@ body.home #primary > #content > article > .entry-main > .entry-header {
 
 
 .ccp-header-utility__link:hover {
-    border-color: var(--ccp-primary);
+    border-color: var(--ccp-secondary);
     background: var(--ccp-white);
     color: var(--ccp-primary);
 }
@@ -357,7 +358,7 @@ body.home #primary > #content > article > .entry-main > .entry-header {
     width: 100%;
     margin: 0;
     border-top: 4px solid transparent;
-    border-bottom: 2px solid var(--ccp-secondary-light);
+    border-bottom: 2px solid var(--ccp-secondary);
     background: var(--ccp-gradient-primary);
     box-shadow: none;
 }
@@ -655,7 +656,7 @@ body.home #primary > #content > article > .entry-main > .entry-header {
 
 
 .ccp-feature-card:hover {
-    border-color: rgb(181 31 46 / 0.3);
+    border-color: var(--ccp-secondary);
 
     box-shadow: var(--ccp-shadow-md);
 
@@ -1250,7 +1251,7 @@ body.home #primary > #content > article > .entry-main > .entry-header {
 
 
 .ccp-shortcut:hover {
-    border-color: var(--ccp-primary);
+    border-color: var(--ccp-secondary);
 
     box-shadow: var(--ccp-shadow-md);
 
@@ -1440,7 +1441,7 @@ body.home #primary > #content > article > .entry-main > .entry-header {
     overflow: hidden;
 
     border: 1px solid var(--ccp-border);
-    border-top: 4px solid var(--ccp-primary);
+    border-top: 4px solid var(--ccp-secondary);
     border-radius: var(--ccp-radius-md);
 
     background: var(--ccp-white);
@@ -1454,8 +1455,8 @@ body.home #primary > #content > article > .entry-main > .entry-header {
 
 
 .ccp-home-news-loop article:hover {
-    border-color: rgb(181 31 46 / 0.3);
-    border-top-color: var(--ccp-primary-dark);
+    border-color: var(--ccp-secondary);
+    border-top-color: var(--ccp-secondary-dark);
 
     box-shadow: var(--ccp-shadow-md);
 
@@ -1698,7 +1699,7 @@ body.home #primary > #content > article > .entry-main > .entry-header {
 
 
 .ccp-region-card:hover {
-    border-color: var(--ccp-primary);
+    border-color: var(--ccp-secondary);
 
     box-shadow: var(--ccp-shadow-md);
 
