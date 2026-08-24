@@ -1041,43 +1041,14 @@ body.home #primary > #content > article > .entry-main > .entry-header {
    ========================================================== */
 
 .ccp-home-hero {
-    position: relative;
-
     overflow: hidden;
 
     background: var(--ccp-gradient-primary);
     color: var(--ccp-white);
-
-    isolation: isolate;
-}
-
-
-.ccp-home-hero::before {
-    position: absolute;
-    z-index: 0;
-    top: 50%;
-    left: 0;
-
-    width: clamp(220px, 18vw, 300px);
-    aspect-ratio: 1;
-
-    background-image:
-        url("/site/wp-content/uploads/2026/08/simbolo-portugal.png");
-    background-repeat: no-repeat;
-    background-position: center;
-    background-size: contain;
-
-    content: "";
-    opacity: 0.05;
-    pointer-events: none;
-    transform: translate(-77%, -50%);
 }
 
 
 .ccp-home-hero__content {
-    position: relative;
-    z-index: 1;
-
     display: grid;
 
     grid-template-columns:
@@ -1089,14 +1060,47 @@ body.home #primary > #content > article > .entry-main > .entry-header {
 
 
 .ccp-home-hero__text {
+    position: relative;
+
     display: flex;
     flex-direction: column;
     justify-content: center;
 
     padding: clamp(2rem, 5vw, 4.5rem);
+    padding-left: clamp(9.75rem, 12vw, 12rem);
 
     background: transparent;
     color: var(--ccp-white);
+
+    isolation: isolate;
+}
+
+
+.ccp-home-hero__text::before {
+    position: absolute;
+    z-index: 0;
+    top: 50%;
+    left: clamp(1.5rem, 2.5vw, 2.5rem);
+
+    width: clamp(110px, 8vw, 132px);
+    aspect-ratio: 1;
+
+    background-image:
+        url("/site/wp-content/uploads/2026/08/simbolo-portugal.png");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: contain;
+
+    content: "";
+    opacity: 0.075;
+    pointer-events: none;
+    transform: translateY(-50%);
+}
+
+
+.ccp-home-hero__text > * {
+    position: relative;
+    z-index: 1;
 }
 
 
@@ -2409,14 +2413,16 @@ body.home #primary > #content > article > .entry-main > .entry-header {
 
     .ccp-home-hero__text {
         padding: 2.5rem;
+        padding-left: clamp(8.125rem, 15vw, 9.5rem);
     }
 
 
-    .ccp-home-hero::before {
-        width: clamp(190px, 20vw, 230px);
+    .ccp-home-hero__text::before {
+        left: 1.5rem;
 
-        opacity: 0.045;
-        transform: translate(-82%, -50%);
+        width: clamp(90px, 10vw, 112px);
+
+        opacity: 0.065;
     }
 
 
@@ -2492,6 +2498,27 @@ body.home #primary > #content > article > .entry-main > .entry-header {
     .ccp-home-stats__grid {
         grid-template-columns:
             repeat(2, minmax(0, 1fr));
+    }
+
+}
+
+
+
+@media (max-width: 820px) {
+
+    .ccp-home-hero__text {
+        padding: 8.625rem 2.5rem 2.5rem;
+    }
+
+
+    .ccp-home-hero__text::before {
+        top: 2rem;
+        left: 2.5rem;
+
+        width: 90px;
+
+        opacity: 0.06;
+        transform: none;
     }
 
 }
@@ -2646,17 +2673,21 @@ body.home #primary > #content > article > .entry-main > .entry-header {
 
 
     .ccp-home-hero__text {
-        padding: 2.5rem 1.25rem;
+        padding:
+            calc(3rem + clamp(72px, 22vw, 88px))
+            1.25rem
+            2.5rem;
     }
 
 
-    .ccp-home-hero::before {
+    .ccp-home-hero__text::before {
         top: 2rem;
+        left: 1.25rem;
 
-        width: clamp(160px, 45vw, 220px);
+        width: clamp(72px, 22vw, 88px);
 
-        opacity: 0.035;
-        transform: translateX(-91%);
+        opacity: 0.05;
+        transform: none;
     }
 
 
