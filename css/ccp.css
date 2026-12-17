@@ -1354,6 +1354,132 @@ body.home #primary > #content > article > .entry-main > .entry-header {
 
 
 /* ==========================================================
+   DESTAQUES INSTITUCIONAIS — HOME
+   ========================================================== */
+
+.ccp-home-highlight {
+    padding-block: var(--ccp-space-6);
+    background: var(--ccp-cream);
+    color: var(--ccp-text);
+    font-family: var(--ccp-font-body);
+    line-height: 1.65;
+}
+
+
+.ccp-home-highlight__grid {
+    display: grid;
+    grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
+    align-items: center;
+    gap: var(--ccp-space-6);
+}
+
+
+.ccp-home-highlight__text {
+    min-width: 0;
+    overflow-wrap: anywhere;
+    text-align: left;
+}
+
+
+.ccp-home-highlight .ccp-home-highlight__text h2 {
+    margin: 0 0 var(--ccp-space-3);
+    color: var(--ccp-primary-dark);
+    font-family: var(--ccp-font-heading);
+    font-size: clamp(1.6rem, 3vw, 2.25rem);
+    line-height: 1.15;
+}
+
+
+.ccp-home-highlight .ccp-home-highlight__text p {
+    max-width: 48rem;
+    margin: 0 0 var(--ccp-space-3);
+    color: var(--ccp-text);
+}
+
+
+.ccp-home-highlight .ccp-home-highlight__text .ccp-home-highlight__eyebrow {
+    display: block;
+    margin: 0 0 var(--ccp-space-2);
+    color: var(--ccp-secondary);
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    line-height: 1.2;
+    text-transform: uppercase;
+}
+
+
+.ccp-home-highlight__grid .ccp-home-highlight__text a.ccp-home-highlight__action {
+    display: inline-flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0 var(--ccp-space-2);
+    min-height: 44px;
+    max-width: 100%;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+
+/* Os estados dos links prevalecem sobre as regras do Vantage. */
+.ccp-home-highlight .ccp-home-highlight__grid :is(
+    .ccp-home-highlight__text a.ccp-home-highlight__action,
+    .ccp-home-highlight__media a
+):any-link {
+    color: var(--ccp-primary);
+    transition: none;
+}
+
+
+.ccp-home-highlight .ccp-home-highlight__grid .ccp-home-highlight__text a.ccp-home-highlight__action:hover,
+.ccp-home-highlight .ccp-home-highlight__grid .ccp-home-highlight__text a.ccp-home-highlight__action:focus-visible {
+    color: var(--ccp-primary-dark);
+    text-decoration: underline;
+    text-underline-offset: 0.2em;
+}
+
+
+.ccp-home-highlight__media {
+    display: grid;
+    justify-items: center;
+    min-width: 0;
+}
+
+
+.ccp-home-highlight__media a {
+    display: block;
+    width: fit-content;
+    max-width: min(100%, 200px);
+    border: 1px solid var(--ccp-border);
+    border-radius: var(--ccp-radius-sm);
+    box-sizing: border-box;
+    overflow-wrap: anywhere;
+}
+
+
+.ccp-home-highlight__media a:hover {
+    border-color: var(--ccp-secondary);
+}
+
+
+.ccp-home-highlight__media img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+
+
+.ccp-home-highlight .ccp-home-highlight__grid :is(
+    .ccp-home-highlight__text a.ccp-home-highlight__action,
+    .ccp-home-highlight__media a
+):focus-visible {
+    outline: 3px solid var(--ccp-gold-700);
+    outline-offset: 3px;
+}
+
+
+
+/* ==========================================================
    08. NOTÍCIAS
    ========================================================== */
 
@@ -2431,6 +2557,16 @@ body.home #primary > #content > article > .entry-main > .entry-header {
     }
 
 
+    .ccp-home-highlight {
+        padding-block: var(--ccp-space-5);
+    }
+
+
+    .ccp-home-highlight__grid {
+        gap: var(--ccp-space-5);
+    }
+
+
     .ccp-home-shortcuts__grid {
         grid-template-columns:
             repeat(3, minmax(0, 1fr));
@@ -2597,6 +2733,11 @@ body.home #primary > #content > article > .entry-main > .entry-header {
         flex-direction: column;
 
         gap: var(--ccp-space-2);
+    }
+
+
+    .ccp-home-highlight__grid {
+        grid-template-columns: minmax(0, 1fr);
     }
 
 
