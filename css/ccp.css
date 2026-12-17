@@ -1357,6 +1357,12 @@ body.home #primary > #content > article > .entry-main > .entry-header {
    DESTAQUES INSTITUCIONAIS — HOME
    ========================================================== */
 
+/* A linha Largura total do SiteOrigin estende o fundo e preserva o eixo do conteúdo. */
+body.home .siteorigin-panels-stretch[data-stretch-type="full"]:has(.ccp-home-highlight) {
+    background-color: var(--ccp-cream);
+}
+
+
 .ccp-home-highlight {
     padding-block: var(--ccp-space-6);
     background: var(--ccp-cream);
@@ -1391,7 +1397,6 @@ body.home #primary > #content > article > .entry-main > .entry-header {
 
 
 .ccp-home-highlight .ccp-home-highlight__text p {
-    max-width: 48rem;
     margin: 0 0 var(--ccp-space-3);
     color: var(--ccp-text);
 }
